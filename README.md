@@ -27,13 +27,11 @@ Aplikasi ini adalah penggabungan dari aplikasi manajemen catatan (Notes) dan pem
 
 ---
 
-##  Dokumentasi (Screenshot)
+## Dokumentasi (Screenshot)
 
 | Halaman News List | Halaman News Detail |
 | :---: | :---: | 
-| ![News List](https://github.com/user-attachments/assets/e1db0f70-193e-45df-aeed-9f88ce195744
-) | ![News Detail](https://github.com/user-attachments/assets/e2b69789-b8b2-4093-87a6-c0a54e05f506
-) | 
+| ![News List](https://github.com/user-attachments/assets/e1db0f70-193e-45df-aeed-9f88ce195744) | ![News Detail](https://github.com/user-attachments/assets/e2b69789-b8b2-4093-87a6-c0a54e05f506) |
 
 ---
 
